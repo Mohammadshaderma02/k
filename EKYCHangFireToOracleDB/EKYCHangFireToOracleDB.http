@@ -1,0 +1,6 @@
+@EKYCHangFireToOracleDB_HostAddress = http://localhost:5173
+
+GET {{EKYCHangFireToOracleDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
